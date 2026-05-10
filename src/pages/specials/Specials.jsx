@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Box, Button, Container, Group, Image, Paper, Stack, Text, Title } from '@mantine/core';
 import PromoModal from '../../components/PromoModal';
-import promoPoster from '../../assets/2026 Easter Promo_page-0001.jpg';
+import promoPoster from '../../assets/Milk & Honey 2026 Promo.jpg';
 import { specialsContent } from '../../siteData';
 
 const Specials = () => {
@@ -50,17 +50,14 @@ const Specials = () => {
               <Stack gap="lg">
                 <Stack gap={6} ta="center">
                   <Text tt="uppercase" fw={700} c="gold.3" style={{ letterSpacing: '0.2em' }}>
-                    Easter feature
+                    New limited-time special!
                   </Text>
-                  <Title order={2}>2026 Easter Promo</Title>
-                  <Text c="rgba(247, 241, 227, 0.8)">
-                    Enjoy the current holiday promotion and tap below to view the flyer larger.
-                  </Text>
+                  <Title order={2}>Milk & Honey Pedicure</Title>
                 </Stack>
 
                 <Image
                   src={promoPoster}
-                  alt="2026 Easter promotional poster for Pedi N. Nails"
+                  alt="Milk and Honey 2026 promotional poster for Pedi N. Nails"
                   radius="lg"
                   fit="contain"
                   mah={720}
