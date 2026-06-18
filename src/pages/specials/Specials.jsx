@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Box, Button, Container, Group, Image, Paper, Stack, Text, Title } from '@mantine/core';
 import PromoModal from '../../components/PromoModal';
-import promoPoster from '../../assets/Milk & Honey 2026 Promo.jpg';
+import promoPoster from '../../assets/July-4th-promo-2026.PNG';
 import { specialsContent } from '../../siteData';
 
 const Specials = () => {
@@ -52,12 +52,12 @@ const Specials = () => {
                   <Text tt="uppercase" fw={700} c="gold.3" style={{ letterSpacing: '0.2em' }}>
                     New limited-time special!
                   </Text>
-                  <Title order={2}>Milk & Honey Pedicure</Title>
+                  <Title order={2}>July 4th Promotion</Title>
                 </Stack>
 
                 <Image
                   src={promoPoster}
-                  alt="Milk and Honey 2026 promotional poster for Pedi N. Nails"
+                  alt="July 4th 2026 promotional poster for Pedi N. Nails"
                   radius="lg"
                   fit="contain"
                   mah={720}

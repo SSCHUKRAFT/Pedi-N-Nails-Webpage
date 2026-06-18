@@ -1,6 +1,6 @@
 import React from 'react';
 import { Button, Image, Modal, Stack, Text, Title } from '@mantine/core';
-import promoPoster from '../assets/Milk & Honey 2026 Promo.jpg';
+import promoPoster from '../assets/July-4th-promo-2026.PNG';
 
 const PromoModal = ({ opened, onClose }) => (
   <Modal
@@ -18,7 +18,7 @@ const PromoModal = ({ opened, onClose }) => (
           'linear-gradient(145deg, rgba(255, 215, 128, 0.1), rgba(255, 255, 255, 0.03)), rgba(13, 13, 13, 0.98)',
         border: '1px solid rgba(239, 207, 127, 0.2)',
         boxShadow: '0 24px 70px rgba(0, 0, 0, 0.48)',
-        maxWidth: 'min(92vw, 720px)',
+        maxWidth: 'min(90vw, 620px)',
       },
       header: {
         background: 'transparent',
@@ -26,7 +26,7 @@ const PromoModal = ({ opened, onClose }) => (
         minHeight: 0,
       },
       body: {
-        padding: '0.1rem 1rem 1rem',
+        padding: '0.1rem 0.85rem 0.85rem',
       },
       close: {
         color: '#efcf7f',
@@ -38,15 +38,15 @@ const PromoModal = ({ opened, onClose }) => (
         <Text tt="uppercase" fw={700} c="gold.3" style={{ letterSpacing: '0.18em' }}>
           Limited-time special
         </Text>
-        <Title order={2}>Milk & Honey Pedicure</Title>
+        <Title order={2}>July 4th Promotion</Title>
       </Stack>
 
       <Image
         src={promoPoster}
-        alt="Milk and Honey 2026 promotional poster for Pedi N. Nails"
+        alt="July 4th 2026 promotional poster for Pedi N. Nails"
         radius="lg"
         fit="contain"
-        mah="78vh"
+        mah="62vh"
       />
 
       <Button color="gold" radius="xl" onClick={onClose}>
