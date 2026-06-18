@@ -154,7 +154,7 @@ export const serviceData = {
     ['Tippi Collagen', '$50'],
     ['Citrine Lavender Pedicure', '$45'],
     ['Standard Pedicure', '$35'],
-    ['Gel Polish', '$15'],
+    ['Add Gel Polish', '$15'],
   ],
   Waxing: [
     ['Eyebrow Wax', '$12'],
