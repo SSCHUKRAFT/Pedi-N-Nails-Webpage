@@ -1,6 +1,6 @@
 import React from 'react';
 import { Button, Image, Modal, Stack, Text, Title } from '@mantine/core';
-import promoPoster from '../assets/July-4th-promo-2026.PNG';
+import promoPoster from '../assets/Minty_Pedicure_Poster_60.png';
 
 const PromoModal = ({ opened, onClose }) => (
   <Modal
@@ -38,12 +38,12 @@ const PromoModal = ({ opened, onClose }) => (
         <Text tt="uppercase" fw={700} c="gold.3" style={{ letterSpacing: '0.18em' }}>
           Limited-time special
         </Text>
-        <Title order={2}>July 4th Promotion</Title>
+        <Title order={2}>Minty Pedicure Promotion</Title>
       </Stack>
 
       <Image
         src={promoPoster}
-        alt="July 4th 2026 promotional poster for Pedi N. Nails"
+        alt="Minty Pedicure promotional poster for Pedi N. Nails"
         radius="lg"
         fit="contain"
         mah="62vh"
