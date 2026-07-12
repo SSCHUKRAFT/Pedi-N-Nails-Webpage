@@ -18,7 +18,10 @@ const PromoModal = ({ opened, onClose }) => (
           'linear-gradient(145deg, rgba(255, 215, 128, 0.1), rgba(255, 255, 255, 0.03)), rgba(13, 13, 13, 0.98)',
         border: '1px solid rgba(239, 207, 127, 0.2)',
         boxShadow: '0 24px 70px rgba(0, 0, 0, 0.48)',
-        maxWidth: 'min(90vw, 620px)',
+        width: 'min(96vw, 720px)',
+        maxWidth: 'min(96vw, 720px)',
+        maxHeight: '94dvh',
+        overflow: 'hidden',
       },
       header: {
         background: 'transparent',
@@ -26,19 +29,21 @@ const PromoModal = ({ opened, onClose }) => (
         minHeight: 0,
       },
       body: {
-        padding: '0.1rem 0.85rem 0.85rem',
+        padding: '0.1rem clamp(0.5rem, 2vw, 0.85rem) clamp(0.5rem, 2vw, 0.85rem)',
       },
       close: {
         color: '#efcf7f',
       },
     }}
   >
-    <Stack gap="md">
+    <Stack gap={{ base: 'xs', sm: 'md' }}>
       <Stack gap={6} px="xs">
         <Text tt="uppercase" fw={700} c="gold.3" style={{ letterSpacing: '0.18em' }}>
           Limited-time special
         </Text>
-        <Title order={2}>Minty Pedicure Promotion</Title>
+        <Title order={2} fz={{ base: '1.35rem', sm: '1.625rem' }}>
+          Minty Pedicure Promotion
+        </Title>
       </Stack>
 
       <Image
@@ -46,7 +51,7 @@ const PromoModal = ({ opened, onClose }) => (
         alt="Minty Pedicure promotional poster for Pedi N. Nails"
         radius="lg"
         fit="contain"
-        mah="62vh"
+        mah="min(72vh, calc(94dvh - 180px))"
       />
 
       <Button color="gold" radius="xl" onClick={onClose}>
