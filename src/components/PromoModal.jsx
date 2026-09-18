@@ -1,6 +1,6 @@
 import React from 'react';
 import { Button, Image, Modal, Stack, Text, Title } from '@mantine/core';
-import promoPoster from '../assets/Minty_Pedicure_Poster_60.png';
+import promoPoster from '../assets/Fall_Pumpkin_Pie_Pedicure_Poster_60.png';
 
 const PromoModal = ({ opened, onClose }) => (
   <Modal
@@ -42,13 +42,13 @@ const PromoModal = ({ opened, onClose }) => (
           Limited-time special
         </Text>
         <Title order={2} fz={{ base: '1.35rem', sm: '1.625rem' }}>
-          Minty Pedicure Promotion
+          Fall Pumpkin Pie Special Pedicure
         </Title>
       </Stack>
 
       <Image
         src={promoPoster}
-        alt="Minty Pedicure promotional poster for Pedi N. Nails"
+        alt="Pedi N. Nails Fall Pumpkin Pie Special Pedicure. Includes steamer. Now $60, originally $70. Limited-time seasonal special."
         radius="lg"
         fit="contain"
         mah="min(72vh, calc(94dvh - 180px))"

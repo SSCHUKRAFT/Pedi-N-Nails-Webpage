@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Box, Button, Container, Group, Image, Paper, Stack, Text, Title } from '@mantine/core';
 import PromoModal from '../../components/PromoModal';
-import promoPoster from '../../assets/Minty_Pedicure_Poster_60.png';
+import promoPoster from '../../assets/Fall_Pumpkin_Pie_Pedicure_Poster_60.png';
 import { specialsContent } from '../../siteData';
 
 const Specials = () => {
@@ -52,12 +52,12 @@ const Specials = () => {
                   <Text tt="uppercase" fw={700} c="gold.3" style={{ letterSpacing: '0.2em' }}>
                     New limited-time special!
                   </Text>
-                  <Title order={2}>Minty Pedicure Promotion</Title>
+                  <Title order={2}>Fall Pumpkin Pie Special Pedicure</Title>
                 </Stack>
 
                 <Image
                   src={promoPoster}
-                  alt="Minty Pedicure promotional poster for Pedi N. Nails"
+                  alt="Pedi N. Nails Fall Pumpkin Pie Special Pedicure. Includes steamer. Now $60, originally $70. Limited-time seasonal special."
                   radius="lg"
                   fit="contain"
                   mah={720}
