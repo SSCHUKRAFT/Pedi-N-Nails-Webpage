@@ -1,80 +1,41 @@
-import React, { useState } from 'react';
-import { Box, Button, Container, Group, Image, Paper, Stack, Text, Title } from '@mantine/core';
-import PromoModal from '../../components/PromoModal';
-import promoPoster from '../../assets/Fall_Pumpkin_Pie_Pedicure_Poster_60.png';
-import { specialsContent } from '../../siteData';
+import React from 'react';
+import { Box, Button, Container, Paper, Stack, Title } from '@mantine/core';
+import { IconPhone } from '@tabler/icons-react';
+import HolidayOffers from '../../components/HolidayOffers';
+import { salonInfo, specialsContent } from '../../siteData';
 
-const Specials = () => {
-  const [promoOpened, setPromoOpened] = useState(false);
-
-  return (
-    <>
-      <PromoModal opened={promoOpened} onClose={() => setPromoOpened(false)} />
-
-      <Box
-        className="page-shell"
-        style={{
-          backgroundImage: `url(${specialsContent.image})`,
-          backgroundAttachment: 'fixed',
-          backgroundPosition: 'center',
-          backgroundRepeat: 'no-repeat',
-          backgroundSize: 'cover',
-        }}
-      >
-        <Container size="md" py={{ base: 80, md: 120 }} pos="relative">
-          <Stack gap="xl">
-            {/* <Paper className="gold-panel" radius="xl" p={{ base: 'xl', md: '3rem' }}>
-              <Stack gap="lg" ta="center">
-                <Text tt="uppercase" fw={700} c="gold.3" style={{ letterSpacing: '0.2em' }}>
-                  Seasonal updates
-                </Text>
-                <Title order={1}>{specialsContent.title}</Title>
-                <Text size="xl" c="rgba(247, 241, 227, 0.8)">
-                  {specialsContent.message}
-                </Text>
-                <Button
-                  component="a"
-                  href={salonInfo.phoneHref}
-                  color="gold"
-                  variant="light"
-                  radius="xl"
-                  size="lg"
-                  leftSection={<IconPhone size={18} />}
-                >
-                  Call for availability
-                </Button>
-              </Stack>
-            </Paper> */}
-
-            <Paper className="gold-panel" radius="xl" p={{ base: 'md', md: 'xl' }}>
-              <Stack gap="lg">
-                <Stack gap={6} ta="center">
-                  <Text tt="uppercase" fw={700} c="gold.3" style={{ letterSpacing: '0.2em' }}>
-                    New limited-time special!
-                  </Text>
-                  <Title order={2}>Fall Pumpkin Pie Special Pedicure</Title>
-                </Stack>
-
-                <Image
-                  src={promoPoster}
-                  alt="Pedi N. Nails Fall Pumpkin Pie Special Pedicure. Includes steamer. Now $60, originally $70. Limited-time seasonal special."
-                  radius="lg"
-                  fit="contain"
-                  mah={720}
-                />
-
-                <Group justify="center">
-                  <Button color="gold" radius="xl" onClick={() => setPromoOpened(true)}>
-                    View Full Promo
-                  </Button>
-                </Group>
-              </Stack>
-            </Paper>
-          </Stack>
-        </Container>
-      </Box>
-    </>
-  );
-};
+const Specials = () => (
+  <Box
+    className="page-shell"
+    style={{
+      backgroundImage: `url(${specialsContent.image})`,
+      backgroundAttachment: 'fixed',
+      backgroundPosition: 'center',
+      backgroundRepeat: 'no-repeat',
+      backgroundSize: 'cover',
+    }}
+  >
+    <Container size="md" py={{ base: 'lg', sm: '3rem' }}>
+      <Paper className="gold-panel" radius="xl" p={{ base: 'md', sm: 'xl' }}>
+        <Stack gap="xl">
+          <Title order={1} ta="center">{specialsContent.title}</Title>
+          <HolidayOffers />
+          <Button
+            component="a"
+            href={salonInfo.phoneHref}
+            mx="auto"
+            color="gold.3"
+            c="black"
+            radius="xl"
+            size="md"
+            leftSection={<IconPhone size={18} />}
+          >
+            Call {salonInfo.phoneDisplay}
+          </Button>
+        </Stack>
+      </Paper>
+    </Container>
+  </Box>
+);
 
 export default Specials;

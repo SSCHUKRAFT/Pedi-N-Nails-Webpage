@@ -11,6 +11,8 @@ import heroImage from './assets/home-bg.jpg';
 import aboutImage from './assets/about-nail.jpg';
 import serviceImage from './assets/services-bg.jpg';
 import specialsImage from './assets/specials-bg.jpg';
+import winterPinePoster from './assets/winter-pine-pedicure.webp';
+import giftCardPoster from './assets/holiday-gift-cards.webp';
 import gallery1 from './assets/gallery/gallery1.jpg';
 import gallery2 from './assets/gallery/gallery2.jpg';
 import gallery3 from './assets/gallery/gallery3.jpg';
@@ -97,9 +99,29 @@ export const servicesContent = {
 
 export const specialsContent = {
   image: specialsImage,
-  title: 'Specials',
-  message:
-    'We do not have any active specials right now, but we would still love to welcome you in for a relaxing visit. Check back soon for seasonal offers.',
+  title: 'Holiday Specials',
+  pedicure: {
+    title: 'Winter Pine Pedicure',
+    poster: winterPinePoster,
+    width: 1086,
+    height: 1448,
+    price: 65,
+    originalPrice: 75,
+    description:
+      'Relax with fresh orange and hot stone massages, a hot towel and a warm neck wrap. Your pedicure also includes steam, a salt soak, a sugar scrub, a masque and lotion.',
+  },
+  giftCards: {
+    title: 'Holiday Gift Cards',
+    poster: giftCardPoster,
+    width: 1024,
+    height: 1535,
+    tiers: [
+      { pay: 50, value: 55 },
+      { pay: 100, value: 115 },
+      { pay: 200, value: 235 },
+      { pay: 500, value: 600 },
+    ],
+  },
 };
 
 export const galleryImages = [

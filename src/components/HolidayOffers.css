@@ -1,0 +1,110 @@
+.holiday-offers {
+  display: grid;
+  /* Match the 3:4 and 2:3 flyers at the same height without cropping. */
+  grid-template-columns: 9fr 8fr;
+  gap: clamp(1rem, 3vw, 2rem);
+}
+
+.holiday-offer {
+  text-align: center;
+}
+
+.holiday-poster {
+  display: block;
+  margin: 0 auto 1rem;
+  cursor: zoom-in;
+  border-radius: var(--mantine-radius-lg);
+  overflow: hidden;
+}
+
+.holiday-poster:focus-visible {
+  outline: 2px solid var(--mantine-color-gold-3);
+  outline-offset: 4px;
+}
+
+.holiday-poster img {
+  width: 100%;
+  height: auto;
+}
+
+.holiday-price {
+  color: var(--mantine-color-gold-3);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.holiday-price span {
+  margin-left: 0.3rem;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #ded6c4;
+}
+
+.holiday-tiers {
+  width: 100%;
+  margin-top: 0.5rem;
+  border-collapse: collapse;
+  font-size: 1.125rem;
+}
+
+.holiday-tiers th {
+  font-weight: 400;
+  color: #ded6c4;
+}
+
+.holiday-tiers td {
+  border-top: 1px solid rgba(239, 207, 127, 0.2);
+}
+
+.holiday-tiers td:last-child {
+  color: var(--mantine-color-gold-3);
+  font-weight: 700;
+}
+
+@media (max-width: 40em) {
+  .holiday-offers {
+    grid-template-columns: 1fr;
+  }
+
+  .holiday-offer + .holiday-offer {
+    border-top: 1px solid rgba(239, 207, 127, 0.22);
+    padding-top: 1rem;
+  }
+}
+
+/* Keep both summaries in view on phones and short screens. */
+@media (max-width: 40em), (max-height: 35em) {
+  .holiday-offers-compact .holiday-offer {
+    display: grid;
+    grid-template-columns: min(36%, 20dvh) 1fr;
+    align-items: center;
+    gap: 1rem;
+    text-align: left;
+  }
+
+  .holiday-offers-compact .holiday-poster {
+    margin: 0;
+  }
+}
+
+@media (min-width: 34em) and (max-height: 35em) {
+  .holiday-offers-compact {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .holiday-offers-compact .holiday-offer {
+    border: 0;
+    padding: 0;
+  }
+}
+
+@media (min-width: 40.01em) and (min-height: 35.01em) {
+  .holiday-offers-compact .holiday-poster {
+    width: fit-content;
+  }
+
+  .holiday-offers-compact img {
+    width: auto;
+    max-height: calc(94dvh - 15rem);
+  }
+}
